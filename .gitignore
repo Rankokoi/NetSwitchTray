@@ -1,0 +1,16 @@
+# Build outputs
+bin/
+obj/
+dist/
+
+# Visual Studio / IDE
+.vs/
+*.user
+*.suo
+*.cache
+.vscode/
+
+# OS / Packaging
+.DS_Store
+Thumbs.db
+*.zip
